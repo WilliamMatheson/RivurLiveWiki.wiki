@@ -16,3 +16,5 @@ If the channel admin presses Stop Broadcast before the stream is shut down, it w
 If you do not want tests and pre-video mapped to the live event then make sure the stream is stopped, then start the stream and then go "start" the broadcast.
 
 Videos under 5 minutes are not saved, so tests can be under 5 minutes does not cause a bunch of junk.
+
+When stopped, it will still wait the stitching window before it fires stopped.
