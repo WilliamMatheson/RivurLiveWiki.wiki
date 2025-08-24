@@ -18,3 +18,5 @@ If you do not want tests and pre-video mapped to the live event then make sure t
 Videos under 5 minutes are not saved, so tests can be under 5 minutes does not cause a bunch of junk.
 
 When stopped, it will still wait the stitching window before it fires stopped.
+
+When DVR is enabled can take up to 2 minutes for video to be played as AWS pools some video first. Without recording is almost instant.
