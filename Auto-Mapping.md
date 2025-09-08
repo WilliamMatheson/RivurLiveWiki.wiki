@@ -1,22 +1,39 @@
-## Auto Mapping
+# Auto Mapping
 
-Auto mapping works in conjunction with the new Auto Start flag in the Live Event record. Version 1 everything was Auto Start, which means if their is a stream for a player, the player will play it. By default all new events are Auto Start by default for backwards compatibility.
+## Introduction
+Auto mapping works in conjunction with the new Auto Start flag in the Live Event record. 
 
-If the Live Event is set to Auto Start = off, the channel admin will need to start the event.
+Version 1 everything was "Auto Start", to recap, if you are streaming to an AWS stream for an event, then player will play it. By default all new events are Auto Start in V2.
 
-The channel admin must login to the Channel Admin console and go to Today's events and click "Start". They can click before of after they are actually streaming. The video stream started before the channel admin still is recorded as part of the video. If the stream is less than 5 minutes long it is not saved.
+If the Live Event is set to Auto Start = off, the channel admin will need to "start" the event for it to be seen in the player. The admin can preview the stream in the Channel Admin without starting the stream.
 
-Stopping the Stream
-When the broadcast is done, the channel admin needs to go in to the Channel Admin console and press "Stop". This will flag the system to auto map that stream to that event. The actual stream should be stopped within 1-2 minutes after press stop in the Admin console.
+Note: Any stream less than 5 minutes is not saved and is discarded.
 
-If the stream is interrupted or started and stopped multiple times, if the event has "started" it will add those videos to that event until the event has been "stopped".
+## Channel Admin
+The channel admin must login to the Channel Admin console and go to Today's events and click "Start".
+
+The channel admin can click the "start" before or after they are actually streaming with the encoder. The "start" has no effect on when the event starts recording, it starts recording as soon as the stream receives data from the encoder and is a limitation of AWS IVS. The video stream started before the channel admin hits "start" is still recorded as part of the video.
+
+### Stopping the Stream
+When the broadcast is done, the channel admin needs to go in to the Channel Admin console and press "Stop". This will flag the system to auto map that stream to that event soon as it stops receiving the stream from the encoder. The actual streaming from the encoder should be stopped within 1-2 minutes after pressing stop in the Admin console.
+
+### Interruptions
+If the streaming from the encoder is interrupted before the stitching window, a video will be created for each start/stop-interrupted cycle. Videos will continually be added to the event until the 'stop' is pressed by the channel admin. If you have events that you suspect will have large interruption is recommended to set AutoStart to true for those events.
 
 Note: If an attempt to start a event for a stream which an event is already using that stream, you will get an error.
 
-## Best Way
+## Best Practices
 
-Start Stream
--------------
-Start to stream, with OBS etc. Within one minute of starting the stream, go into the Admin console and press "Start".
-Stopping a broadcast, go into the Admin Console and select "Stop" and then turn off the streaming.
+Use AutoStart = false (thus Auto Mapping) with reliable producers broadcasting from a stable Internet connection.
 
+### Starting the Event
+ - test connectivity anytime for less than 5 minutes so its not recording
+ - after testing do not start streaming again until 1 minute after your stitching window
+ - start broadcast 5 minutes before start time to hydrate CDN and that the DVR Url is properly mapped
+ - 2 minutes before the start time of the event have the channel admin "Start" the event. The cache is one minute, so it will take at least one minute to be active in the player
+
+### Stopping the Event
+ - after the event is over, go to the channel admin and "Stop" the broadcast. Do this BEFORE turning off the encoder stream.
+ - before the end of the stitching window turn off the encoder stream
+
+Note: There is no "auto stop" if you forget to stop the event.
