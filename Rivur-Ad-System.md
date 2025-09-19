@@ -6,7 +6,7 @@ Commissions for participants for each SKU will be defined to help reduce the fee
 
 There is a master switch for Rivur Ads to be enabled. It is enabled for Beta but will not be active for production until one of the Rivur products is ready to promote. The master switch also activates a "Try Rivur Chat" in the footer of all pages for all companies and channels.
 
-There is no management of banners and links, the feature just needs to be activated.
+Rivur Ades require no management of banners and links, the feature just needs to be activated.
 
 ## Configuration
 
@@ -22,6 +22,7 @@ There are three options to enable and can be combined in any manner.
  - `Enable Rivur Enhanced Banners` - This places an "event" card as described above. This will also add a banner add to the calendar view for a channel. **(Not active yet)**. 
  - Enable Rivur Prerolls - This enables a prerolls for the channel. If prerolls are enabled at the company level this setting is ignored and set internally to true.
 
+## Upcoming
 Soon there will be a page that will list all the ads so they can be previewed.
 
 Also working on longer videos of 30 seconds to 2 minutes to be played during intermissions, etc. to explain the product in greater detail. Taking advantage of dead air is a good opportunity for product awareness.
