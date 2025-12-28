@@ -13,16 +13,16 @@ AirPlay allows you to stream video from your iOS device to compatible TVs, Apple
 1. **Start playing your video** in Safari or your browser
 2. **Look for the AirPlay icon** in the video player controls (top-left corner, circled in yellow in image below)
 
-<img width="2556" height="1179" alt="image" src="https://github.com/user-attachments/assets/26a3f86d-d404-482b-a810-88a0e1c3ebca" />
+<img width="852" height="393" alt="image" src="https://github.com/user-attachments/assets/26a3f86d-d404-482b-a810-88a0e1c3ebca" />
 
 3. **Tap the AirPlay icon** to see available devices
 4. **Select your TV or streaming device** from the list
 
-<img width="1178" height="2432" alt="image" src="https://github.com/user-attachments/assets/a67581b0-2bb5-465c-bffc-9a7b8b96032b" />
+<img width="393" height="811" alt="image" src="https://github.com/user-attachments/assets/a67581b0-2bb5-465c-bffc-9a7b8b96032b" />
 
 5. Your video will now play on the selected device. You'll see the AirPlay icon highlighted, indicating an active connection
 
-<img width="1178" height="2434" alt="image" src="https://github.com/user-attachments/assets/c776eeeb-eea1-4caf-8592-b224c2c5e11f" />
+<img width="393" height="811" alt="image" src="https://github.com/user-attachments/assets/c776eeeb-eea1-4caf-8592-b224c2c5e11f" />
 
 ### To Stop Casting:
 - Tap the AirPlay icon again and select **"iPhone Speaker"** or **"iPad Speaker"** to return playback to your device
@@ -39,11 +39,11 @@ Android devices use Smart View (Samsung) or Cast (Google) to stream content to c
 2. **Swipe down again** to see all quick setting tiles
 3. **Tap "Smart View"** or **"Cast"** (depending on your device, circled in red in image below)
 
-<img width="1080" height="2640" alt="image" src="https://github.com/user-attachments/assets/e69a15d5-0c31-4243-aeec-50dd9728a211" />
+<img width="360" height="880" alt="image" src="https://github.com/user-attachments/assets/e69a15d5-0c31-4243-aeec-50dd9728a211" />
 
 4. **Select your TV or casting device** from the available devices list
 
-<img width="1080" height="2640" alt="image" src="https://github.com/user-attachments/assets/8f48d16f-e531-4e56-bac0-5151d2b1b42a" />
+<img width="360" height="880" alt="image" src="https://github.com/user-attachments/assets/8f48d16f-e531-4e56-bac0-5151d2b1b42a" />
 
 5. Your screen will now be mirrored to your TV. Navigate to your video and start playing
 
