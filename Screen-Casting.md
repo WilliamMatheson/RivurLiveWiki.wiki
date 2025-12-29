@@ -4,6 +4,8 @@ This guide will help you cast videos from your mobile device or computer to your
 
 As screen casting is becoming a part of the operating system we will not be building a plug-in directly for the player as support for those plug-ins are being reduced in favor of native integrations.
 
+Not all combinations of TVs, mobile phones and laptops work, so if you have a compatible combination it will work, if not we cannot assist. Foe example, many time Windows laptops do not cast well to Samsung TVs, and android devices not using Chrome do not cast consistently.
+
 ---
 
 ## iPhone or iPad (AirPlay)
