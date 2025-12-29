@@ -1,6 +1,8 @@
 # How to Cast Videos to Your TV
 
-This guide will help you cast videos from your mobile device or computer to your smart TV or streaming device. This requires iOS 26, Android 15, or Windows 11 with hardware that supports screencasting.
+This guide will help you cast videos from your mobile device or computer to your smart TV or streaming device. This requires iOS 26, Android 15, or Windows 11 with hardware that supports screen casting.
+
+As screen casting is becoming a part of the operating system we will not be building a plug-in directly for the player as support for those plug-ins are being reduced in favor of native integrations.
 
 ---
 
